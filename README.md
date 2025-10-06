@@ -1,78 +1,70 @@
-<div align="center">
-  <br>
-  <img src="client\public\img\logo_trans.png">
-  <h1>💲 MERN Expense Tracker 💲</h1>
-  <strong>Lets make money work in your favor</strong>
-  <br></br>
-  <a href="https://reactjs.org/">
-    	<img src="https://img.shields.io/badge/%20-reactjs-%231791ff">
-         
-  </a>
-  <a href="https://www.mongodb.com/">
-    	<img src="https://img.shields.io/badge/%20-mongodb-%231791ff">
-         
-  </a>
-  <a href="https://expressjs.com/">
-    	<img src="https://img.shields.io/badge/%20-expressjs-%231791ff">
-         
-  </a>
-  <a href="https://mongoosejs.com/">
-    	<img src="https://img.shields.io/badge/%20-mongoose-%231791ff">
-         
-  </a>
-  <a href="https://nodejs.org/">
-    	<img src="https://img.shields.io/badge/%20-nodejs-%231791ff">
-         
-  </a>
-  <a href="https://redux.js.org/">
-    	<img src="https://img.shields.io/badge/%20-redux-%231791ff">
-         
-  </a>
-  <a href="https://redux-toolkit.js.org/rtk-query/overview">
-    	<img src="https://img.shields.io/badge/%20-rtk--query-%231791ff">
-         
-  </a>
-  <a href="https://tailwindcss.com/">
-    	<img src="https://img.shields.io/badge/%20-tailwindcss-%231791ff">
-         
-  </a>
-  <br></br>
-</div>
+# Getting Started with Create React App
 
-# Expense Tracker
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-A **Full Stack Expense Tracker** with full functionality like adding trasactions, deleting trasactions, showing history, graph
+## Available Scripts
 
-### 🤔 For Live Example:
+In the project directory, you can run:
 
-[MERN-Expense-Tracker](https://bright-cuff-tick.cyclic.app/)
+### `npm start`
 
-### 👨‍💻 Execution:
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-- Clone this repo using git clone in your terminal
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-```
-git clone https://github.com/sakshgupta/MERN-Expense-Tracker.git
-```
+### `npm test`
 
-**OR**
-<br></br>
-Zip Download the Repository and Extract it's contents.
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-- CD over to client
-- Run `npm i` then `npm start`
-- CD over to server
-- Run `npm i`
-- Visit [http://localhost:3000/](http://localhost:3000/)
+### `npm run build`
 
-### ➕ Expense Tracker
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-<p align="center">
-  <img src="client\public\img\tracker.png" width="700" alt="Intial View of App">
-</p>
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-<p align='center'>
-    <b>Made with ❤ by </b>
-    <a href="https://github.com/sakshgupta">@sakshgupta</a>
-</p>
+### `npm run eject`
+
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+
+## Learn More
+
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+
+To learn React, check out the [React documentation](https://reactjs.org/).
+
+### Code Splitting
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+
+### Analyzing the Bundle Size
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+
+### Making a Progressive Web App
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+
+### Advanced Configuration
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+
+### Deployment
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+
+### `npm run build` fails to minify
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
